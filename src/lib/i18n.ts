@@ -141,7 +141,7 @@ export const translations = {
       index: "04 / FIND ME ONLINE",
       title: "elsewhere,\nonline.",
       navigation: "Social links",
-      copyright: "© 2026 VICTOR / VITOO.DEV",
+      copyright: "© 2027 VICTOR / VITOO.DEV",
     },
     newTab: "opens in a new tab",
     shared,
@@ -222,7 +222,7 @@ export const translations = {
       index: "04 / ENCONTRE-ME ONLINE",
       title: "em outros\nlugares.",
       navigation: "Links sociais",
-      copyright: "© 2026 VICTOR / VITOO.DEV",
+      copyright: "© 2027 VICTOR / VITOO.DEV",
     },
     newTab: "abre em uma nova aba",
     shared: {
